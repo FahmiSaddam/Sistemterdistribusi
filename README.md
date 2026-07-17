@@ -2,20 +2,6 @@
 
 Sistem manajemen pesanan dan inventori berbasis mikroservice yang dibangun menggunakan Flask. Sistem ini mendemonstrasikan komunikasi antar-service, manajemen transaksi terdistribusi, dan reservasi stok dalam arsitektur mikroservice.
 
-## 📋 Daftar Isi
-
-- [Gambaran Umum](#gambaran-umum)
-- [Arsitektur](#arsitektur)
-- [Fitur](#fitur)
-- [Prasyarat](#prasyarat)
-- [Instalasi](#instalasi)
-- [Menjalankan Aplikasi](#menjalankan-aplikasi)
-- [Dokumentasi API](#dokumentasi-api)
-- [Penggunaan Client](#penggunaan-client)
-- [Struktur Project](#struktur-project)
-- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
-- [Contoh Penggunaan](#contoh-penggunaan)
-
 ## 🎯 Gambaran Umum
 
 Sistem ini terdiri dari dua mikroservice independen yang berkomunikasi melalui REST API:
@@ -94,7 +80,7 @@ Sistem ini mengimplementasikan pola transaksi terdistribusi dua-fase untuk memas
 ### 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/FahmiSaddam/Sistemterdistribusi.git
 cd apps
 ```
 
